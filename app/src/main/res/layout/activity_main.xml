@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@drawable/background_gradient"
+    >
+
+    <TextView
+        android:id="@+id/tvTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Отгадай число в диапазоне от 1 до 10"
+        android:textAlignment="center"
+        android:textColor="@color/violet"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"/>
+
+    <TextView
+        android:id="@+id/tvLives"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Осталось попыток: -"
+        android:visibility="visible"
+        android:textColor="@color/violet"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:textColor="@color/violet"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+    android:id="@+id/edNumber"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textAlignment="center"
+    android:textSize="16sp"
+    android:padding="20dp"
+    android:layout_marginHorizontal="20dp"
+    android:layout_marginVertical="15dp"
+    android:inputType="number"
+    android:hint="Введите число"/>
+
+    <Button
+        android:id="@+id/btnGuess"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Нажмите для проверки"
+        android:layout_marginVertical="20dp"
+        android:layout_marginHorizontal="40dp"/>
+
+    <Button
+        android:id="@+id/btnHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Подсказка (осталось 3)"
+        android:layout_marginVertical="10dp"
+        android:layout_marginHorizontal="40dp"/>
+
+</LinearLayout>

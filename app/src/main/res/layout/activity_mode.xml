@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="@drawable/background_gradient"
+    >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите режим игры"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/violet"
+        android:layout_marginBottom="40dp"/>
+    
+    <Button
+        android:id="@+id/btnSaveMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="С сохранением"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnNoSaveMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Без сохранения"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnTimerMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Игра на время"/>
+
+</LinearLayout>
